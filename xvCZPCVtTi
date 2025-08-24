@@ -1,0 +1,18 @@
+import numpy as np
+
+# Generate a random array
+array = np.random.randint(1, 100, 10)
+
+# Sort the array in descending order
+sorted_array = np.sort(array)[::-1]
+
+# Print out the sorted array
+print(sorted_array)
+
+# Calculate the mean of the array
+mean = np.mean(array)
+print("Mean:", mean)
+
+# Calculate the median of the array
+median = np.median(array)
+print("Median:", median)
